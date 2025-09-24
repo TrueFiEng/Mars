@@ -1,5 +1,5 @@
 # Ethereum Mars
-![CI](https://github.com/ethworks/mars/workflows/CI/badge.svg)
+[![CI](https://github.com/ethworks/mars/workflows/CI/badge.svg)](https://github.com/TrueFiEng/Mars/actions)
 
 Devops tool for Ethereum Smart Contracts to take your project to the moon and beyond.
 
